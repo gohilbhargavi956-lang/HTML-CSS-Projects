@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>movie page</title>
+    <link rel="stylesheet" href="movie.css">
+    <style>
+         body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0f171e;
+      color: white;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background-color: #0f171e;
+      border-bottom: 1px solid #222;
+    }
+
+    header h1 {
+      color: #00a8e1;
+      font-size: 24px;
+      margin: 0;
+      cursor: pointer;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #ccc;
+      font-size: 16px;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+    .hero {
+      height: 400px;
+      display: flex;
+      align-items: center;
+      /* padding: 50px; */
+      /* border: 1px solid red; */
+    }
+
+    .hero .box{
+            /* border: 2px solid red; */
+           width: 40%;
+           background-color: #0f171e;
+           margin: 0px;
+           width: 800px;
+          height: 300px;
+         padding: 50px;
+         }
+
+         .box h2:hover{
+            background-color: #00a8e1;
+         }
+         .box1{
+            background-color: black;
+            color: white;
+            position: relative;
+            /* left:1px; */
+            z-index: 5;
+            padding: 50px;
+         }
+    .hero-content img{
+        /* border: 1px solid red; */
+        width: 700px;
+        height: 350px;
+        /* padding-left:50px ; */
+        /* border-radius: 10px; */
+        box-shadow: rgba(0, 0, 0, 0.15) 0px 15px 25px, rgba(0, 0, 0, 0.05) 0px 5px 10px;
+        transition: transform 0.3s; 
+    }
+
+    img:hover{
+      transform: scale(1.05);
+    }
+    .hero h2 {
+      font-size: 48px;
+      margin: 0;
+      color: white;
+    }
+
+    .hero p {
+      color: #ccc;
+      margin-top: 10px;
+      line-height: 1.5;
+      font-size: 19px;
+    }
+
+    .buttons {
+      margin-top: 20px;
+    }
+
+    .buttons button {
+      background-color:gray;
+      border: none;
+      padding: 10px 20px;
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-left: 60px;
+      margin-top: 70px;
+       transition: transform 0.3s; 
+    }
+    .buttons .btn{
+      background-color:gray;
+      border: none;
+      padding: 10px 20px;
+      color: white;
+      font-size: 40px;
+      font-weight: bold;
+      border-radius:100%;
+      height:60px;
+      cursor: pointer;
+      margin-left: 20px;
+      transition: transform 0.3s; 
+    }
+
+    .btn:hover{
+     background-color: lightgray; 
+     transform: scale(1.05);
+    }
+    .buttons button:hover {
+      background-color: lightgray;
+       transform: scale(1.05);
+    }
+
+    .movies {
+      padding: 40px;
+    }
+
+    .movies h3 {
+      margin-bottom: 20px;
+      font-size: 28px;
+    }
+
+    .movie-grid {
+      display: flex;
+      gap: 20px;
+    }
+
+    .movie-card {
+      background-color: #1b2530;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .movie-card:hover {
+      transform: scale(1.05);
+    }
+
+    .movie-card img {
+      width:350px;
+      height: 150px;
+    }
+    </style>
+</head>
+<body>
+   <header>
+    <h1>prime video</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Movies</a>
+      <a href="#">TV Shows</a>
+      <a href="#">Live TV</a>
+      <a href="#">Join Prime</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class=" box box1">
+      <h2>HOUSEFULL 5</h2>
+      <p>In this murder mystery comedy, imposters claiming to be a late billionaire's son compete for his fortune</p>
+      <div class="buttons">
+        <button>Watch Now<br>Join Prime</button>
+        <button class="btn">&#43;</button>
+        <button class="btn">&#8505;</button>
+    
+    <p style="font-size: 15px;padding-left:55px;margin-top: 15px;">🧺Watch with a Prime membership</p>
+      </div>
+    </div>
+     <div class="hero-content">
+        <img src="./image/housefull.png" alt="">
+    </div>
+  </section>
+
+  <section class="movies">
+    <h3>Top movies see more  </h3>
+    <div class="movie-grid">
+      <div class="movie-card">
+        <img src="https://v3img.voot.com/resizeMedium,w_1090,h_613/v3Storage/assets/stree-1674872486746.jpg" alt="Movie 1">
+      </div>
+      <div class="movie-card">
+        <img src="./image/sky force.webp" alt="Movie 2">
+      </div>
+      <div class="movie-card">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.oDziBsmdwPGjIO37EKDpXgHaEK?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Movie 3">
+      </div>
+      <div class="movie-card">
+        <img src="./image/tiger.webp" alt="Movie 4">
+      </div>
+      <div class="movie-card">
+        <img src="./image/gaati.jpg" alt="Movie 5">
+      </div> 
+      </div>
+    </div>
+  </section>
+  <section class="movies">
+    <h3>Latest movie see more</h3>
+    <div class="movie-grid">
+      <div class="movie-card">
+        <img src="./image/kalki.webp" alt="movie1">
+        
+      </div>
+      <div class="movie-card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.8sszfaO5XuXi8WnhpaxXswHaLH?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Movie 2">
+      </div>
+      <div class="movie-card">
+        <img src="./image/housefull.png" alt="Movie 3">
+        
+      </div>
+      <div class="movie-card">
+        <img src="./image/kantara.webp" alt="Movie 4">
+       
+      </div>
+      <div class="movie-card">
+        <img src="./image/malik.webp" alt="Movie 5">
+      </div>
+    </div>
+  </section>
+
+   <section class="movies">
+    <h3>Horror movie see more</h3>
+    <div class="movie-grid">
+      <div class="movie-card">
+        <img src="./image/tumbbad.webp" alt="movie1">
+        
+      </div>
+      <div class="movie-card">
+        <img src="https://v3img.voot.com/resizeMedium,w_1090,h_613/v3Storage/assets/stree-1674872486746.jpg" alt="Movie 2">
+      </div>
+      <div class="movie-card">
+        <img src="./image/aghthiyaa.webp" alt="Movie 3">
+        
+      </div>
+      <div class="movie-card">
+        <img src="./image/bhul bhulaiya.webp" alt="Movie 4">
+       
+      </div>
+      <div class="movie-card">
+        <img src="./image/golmal.webp" alt="Movie 5">
+      </div>
+    </div>
+  </section>
+
+  <section class="movies">
+    <h3>Kids and family movies see more</h3>
+    <div class="movie-grid">
+      <div class="movie-card">
+        <img src="./image/sonig.webp" alt="movie1">
+        
+      </div>
+      <div class="movie-card">
+        <img src="./image/baby boss.webp" alt="Movie 2">
+      </div>
+      <div class="movie-card">
+        <img src="./image/angry birds.webp" alt="Movie 3">
+        
+      </div>
+      <div class="movie-card">
+        <img src="./image/spider men.webp" alt="Movie 4">
+       
+      </div>
+      <div class="movie-card">
+        <img src="./image/angry birds2.webp" alt="Movie 5">
+      </div>
+    </div>
+  </section>
+</body>
+</html>

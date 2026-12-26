@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>online shoesy project </title>
+    <style>
+         * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family:'Times New Roman', Times, serif;
+         }
+    body {
+      background-color: #f3f3f3;
+    }
+
+    .layer1 {
+      border: 1px solid #ccc;
+      width: 100%;
+      margin: 0 auto;
+      background-color: #fff;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      background-color: #000;
+      color: #fff;
+    }
+
+    .logo {
+      width: 150px;
+      height: 35px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #00bcd4;
+    }
+
+    .bb {
+      display: flex;
+      gap: 20px;
+    }
+
+    .bb a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s;
+      font-size:16px ;
+    }
+
+    .bb a:hover {
+      color: #00bcd4;
+        }
+
+
+    .layer2 {
+      color: rgb(74, 71, 71);
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 15px 0;
+      background-color: #d3d0d09e;
+      cursor: pointer;
+    }
+
+    .shoes {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #111427;
+      color: white;
+      padding: 80px 100px;
+
+    }
+    .shoes img{
+        width: 500px;
+    }
+
+    .intro {
+      width: 45%;
+      text-align: left;
+    }
+
+    .intro h2 {
+      font-size: 40px;
+      margin-bottom: 15px;
+      color: #fff;
+    }
+
+    .intro p {
+      margin-bottom: 25px;
+      color: #bbb;
+      font-size: 16px;
+    }
+     .btn {
+      background:#111427;
+      border: 2px solid #5c6cff;
+      color: #fff;
+      padding: 10px 25px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: all 0.3s;
+      text-transform: uppercase;
+    }
+
+    .btn:hover {
+      background-color: #5c6cff;
+      color: #fff;
+    }
+    .layer3{
+        text-align: center;
+        margin-top: 70px;
+    }
+    .layer3 h1{
+        font-size: 35px;
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        padding: 10px;
+    }
+
+    .layer3 p{
+        font-size: 20px;
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: gray;
+        padding: 10px;
+    }
+.product{
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+.collections img {
+      width: 300px;
+      height: 250px;
+      transition: transform 0.3s;
+    }
+
+    .collections:hover img {
+      transform: scale(1.05);
+    }
+
+    .collections h5 {
+      margin-top: 15px;
+      font-size: 28px;
+      text-align: center;
+    }
+
+     .collections p {
+      font-size: 20px;
+      color: gray;
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+
+    .collections h6 {
+      color: #5c6cff;
+      font-weight: bold;
+      margin-top: 5px;
+      font-size: 30px;
+      font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+    }
+ footer {
+      background: #000;
+      color: #fff;
+      padding: 20px;
+      font-size: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+    .icons {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .icons img {
+      height: 100px;
+      width: 100px;
+      margin-left: 100px;
+    }
+     p{
+        font-size: 20px;
+    }
+    @media (max-width: 992px) {
+      .shoes {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .intro {
+        max-width: 100%;
+        margin-bottom: 40px;
+      }
+
+      .shoes img {
+        width: 300px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .product {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .intro h2 {
+        font-size: 28px;
+      }
+    }
+    </style>
+</head>
+<body>
+    <div class="layer1">
+    <header>
+       <img src="https://i.vimeocdn.com/video/1374161500-d96c39a61b743bfd311da9a78d66d339fa760577a498c5b105fad44a8e1404a5-d?f=webp" class="logo" alt="">
+         <nav>
+             <ul>
+                  <li><a href="#">ARTICLES</a></li>
+                  <li><a href="#">SHOP</a></li>
+                  <li><a href="#">MAGAZINE</a></li>
+                  <li><a href="#">HELP</a></li>
+            </ul>
+        </nav>
+      <div class="bb">
+        <a href="#">JOHN DOE</a>
+        <a href="#" class="cart">CART (1)</a>
+        <a href="#" class="gender">MEN</a>
+        <a href="#" class="gender">WOMEN</a>
+      </div>
+    </header>
+
+    <div class="layer2">
+        <h3> POPULAR</h3>
+        <h3> MOST VIEWED</h3>
+        <h3> NEWST</h3>
+        <h3> RANDOM</h3>
+    </div>
+    <div class="shoes">
+        <img src="https://file.aiquickdraw.com/imgcompressed/img/compressed_3ea147c5095a79ee0227859696e063f0.webp" alt="shoes">
+      <div class="intro">
+        <h2>Hiroshi Fujiwara’s<br>x Nike</h2>
+        <p>Following initial images released last week, we bring you Hiroshi Fujiwara’s collaboration with Nike. A blend of classic streetwear aesthetics and performance design.</p>
+        <button class="btn">Watch the Video</button>
+      </div>
+    </div>
+        <div class="layer3">
+            <h1>
+                OTHER  GREAT SHOES
+            </h1>
+            <P>
+                Each shoes is based off of a similar aesthetic as well as <br> being tailored to your general taste. 
+            </P>
+            <div class="product">
+                    <div class="collections">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzo-rGsHUy3x2igONzfEjVzqHrefus4kY-hg&s" alt="gold">
+                        <h5>Nike Roshe Gold</h5>
+                        <p> 24 Left in stock</p>
+                        <h6>$120</h6>
+                    </div>
+                    <div class="collections">
+                        <img src="https://file.aiquickdraw.com/imgcompressed/img/compressed_f8769206cd169f1edea6929c085e5cc1.webp" alt="france">
+                        <h5>Nike Roshe France</h5>
+                        <p> 20 Left in stock</p>
+                        <h6>$95</h6>
+                    </div>
+                    <div class="collections">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6reCUlYEZJugx6iVaIpzmILqrQq-ssGbXBw&s" alt="racer">
+                        <h5>Nike Roshe Racer</h5>
+                        <p> 48 Left in stock</p>
+                        <h6>$85</h6>
+                    </div> 
+            </div>
+            <div>
+                  <p style="color: #807a7a;font-weight: bold;margin: 20px;"> 
+                    want to change your Preferences?
+                  </p>
+           </div>
+        </div>
+
+         <footer>
+      <div class="icons">
+        <p></p>
+        <img src="https://static.vecteezy.com/system/resources/previews/017/221/797/original/facebook-logo-transparent-background-free-png.png" alt="facebook">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDydOoTB3mhWwxdum41PJYGshzdGDESOpT-g&s" alt="insta">
+        <img src="https://static.vecteezy.com/system/resources/previews/018/930/568/non_2x/pinterest-logo-pinterest-transparent-free-png.png" alt="pinterest">
+      </div>     
+      <p>HELP / CUSTOMER SERVICE</p>
+    </footer>
+ </div>
+</div>
+
+</body>
+</html>
