@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coffee with Responsive </title>
+    <style>
+        body{
+            border: 50px solid #503f3d;
+            margin: 0;
+            padding: 0;
+            color: #3b2b29;
+            width: 70%;
+            height: auto;
+            margin-left: 10%;
+            background-color: bisque;
+        }
+        .header{
+            background-color: #e3cab7;
+             padding: 10px 20px;
+        }
+        .logo img{
+            width: 150px;
+            height: auto;
+        }
+        nav{
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          justify-content: space-between; 
+        }
+        Nav a{
+            text-decoration: none;
+            color: brown;
+            padding: 10px;
+            margin: 0 15px;
+            font-size: 25px;
+            font-weight: bold;
+        }
+        .hero{
+           background-image: url("https://watermark.lovepik.com/photo/20211121/large/lovepik-coffee-bean-picture_500651963.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            color: #e3cab7;
+            padding: 150px 40px;
+            text-align: left;
+            position: relative;
+            border-radius:;
+        }
+        .hero h1{
+            font-size: 40px;
+            margin-bottom: 10px;
+            font-family:'Times New Roman', Times, serif;
+        } 
+
+        .hero button{
+            background-color: white;
+            border: none;
+            color: balck;
+            border-radius: 20px;
+            box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+            padding: 10px 24px;
+            cursor: pointer;
+        }
+        .section {
+            background-color: #e3cab7;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .section h2{
+            font-size: 25px;
+           color:brown;
+        }
+         .section p{
+            font-size: 20px;
+            color:balck ;
+        }
+        .boxes{
+            /* border: 1px solid brown; */
+            text-align: center;
+            margin-top: 30px;
+            padding: 10px;
+        }
+        .box{
+            /* border: 1px solid brown; */
+            background-color: #d0b4a4;
+            display: inline-block;
+            width: 250px;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 25px;
+             position: relative; 
+            overflow: hidden;
+        }
+        .box img{
+            width: 250px;
+            height: 200px;
+            border-radius: 25px;
+        }
+  
+        .Top {
+           position: absolute;
+           top: 0;
+           left: 0;
+           width: 100%;
+           height: 100%;
+           color: white;
+           display: flex;
+           flex-direction: column;
+           justify-content: center;
+           align-items: center;
+           border-radius: 25px;
+      }
+
+         .box h3{
+          font-size: 24px;
+          color: rgb(150, 92, 20);
+          margin: 10px 0 5px;
+        }
+        .box p{
+             margin-bottom: 10px;
+            color: #342b29; 
+            display: inline-block;
+        }
+         .box button{
+            display: inline-block;
+            background-color: #3b2b29;
+            color: white;
+            border: none;
+            padding: 7px 38px;
+            margin-left: 22px;
+            border-radius: 15px;
+        }
+        .footer {
+           background-color: #3b2b29;
+           color: white;
+           padding: 20px 10px;
+           text-align: center;
+           margin: 0;
+
+        }
+      .footer-columns {
+          display: inline-block;
+          text-align: left;
+          margin: 0 30px;
+      }
+    .footer-columns h4 {
+           margin-bottom: 10px;
+      }
+    .footer-columns a {
+          color: #e9d3c5;
+          text-decoration: none;
+          display: block;
+          font-size: 14px;
+      }
+     @media (max-width: 992px) {
+      body {
+        width: 90%;
+        margin-left: 5%;
+        border: 20px solid #503f3d;
+      }
+      nav {
+        flex-direction: column;
+        align-items: center;
+      }
+      nav a {
+        margin: 5px 0;
+        font-size: 20px;
+      }
+      .hero {
+        text-align: center;
+        padding: 100px 20px;
+      }
+      .hero h1 {
+        font-size: 35px;
+      }
+      .hero button {
+        padding: 10px 20px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .boxes {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .box {
+        width: 90%;
+        margin: 10px 0;
+      }
+      .box img {
+        width: 100%;
+        height: auto;
+      }
+      .footer-columns {
+        display: block;
+        text-align: center;
+        margin: 10px 0;
+      }
+    }
+
+    @media (max-width: 480px) {
+      nav a {
+        font-size: 18px;
+      }
+      .hero h1 {
+        font-size: 28px;
+      }
+      .section h2 {
+        font-size: 20px;
+      }
+      .section p {
+        font-size: 16px;
+      }
+    }
+    </style>
+</head>
+<body>
+    <div class="header">
+            <nav>
+            <div class="logo"><img src="./image/coffee-cup.png" alt="logo"></div> 
+             <a href="#"> HOME</a>
+             <a href="#"> MENU</a>
+             <a href="#">BLOG</a>
+             <a href="#">MEDIA</a>
+              <a href="#">CONTACT</a>
+        </nav>
+     </div>
+    <div class="hero">
+            <h1>FRESHLY ROASTED</h1>
+            <h1 style="font-size: 90px;
+            letter-spacing: 10px;
+            margin-top: 2px;
+            font-family:fantasy;">COFFEE</h1>
+            <button>Shop Now </button>
+     </div>
+       <div class="section">
+  <h2>TOP CATEGORIES</h2>
+  <p>Explore The Recent Most Bought Drinks This Week</p>
+  <div class="boxes">
+    <div class="box">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVul3CmLBl6YEeS6DTiCyvcvxFnIqhUmLecQ&s" alt="">
+      <div class="Top">
+         <h3 style="color: white; font-size: 20px;margin-top: 25px;">Coffee Mocha</h3>
+         <button>View More</button>
+      </div>
+    </div>
+    <div class="box">
+      <img src="https://w0.peakpx.com/wallpaper/260/440/HD-wallpaper-cafe-cappuccino-lovely-fresh-beans-cappuccino-capuchino-coffee-beans-nice-watch-coffee-cup-morning.jpg" alt="">
+      <div  class="Top">
+         <h3 style="color: white; font-size: 20px;  margin-top: 25px;">Espresso Americano</h3>
+          <button>View More</button>
+      </div>
+    </div>
+    <div class="box">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPXYaZ0GB5tWk4VO93M7GK020GyEIK_oqkUQ&s" alt="">
+      <div  class="Top">
+         <h3 style="color: white; font-size: 20px;margin-top: 25px;">Cappuccino</h3>
+           <button>View More</button>
+      </div>
+    </div>
+  </div>
+
+    <div class="section">
+         <h2>TOP MILK SHAKES</h2>
+         <p>Explore The Recent Most Bought Shakes This Week</p>
+        <div class="boxes">
+         <div class="box">
+            <img src="./image/2.png" alt="">
+            <h3>Mocha Shake</h3>
+            <p>$20.00</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="box">
+            <img src="./image/4.png" alt="">
+            <h3>Lavender Shake</h3>
+            <p>$20.00</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="box">
+            <img src="./image/5.png" alt="">
+            <h3>Caramel Shake</h3>
+            <p>$20.00</p>
+            <button>Buy Now</button>
+     </div>
+  </div>
+
+    <div class="section">
+  <h2>LATEST BLOGS</h2>
+  <p>Explore The Recent Most Bought Shakes This Week</p>
+  <div class="boxes">
+    <div class="box">
+      <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80" alt="">
+      <h3>Coffee Connoisseur</h3>
+      <p>Learn about the art of brewing perfect coffee.</p>
+    </div>
+    <div class="box">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy0SU-LM_knAIMZo1ADkoRSF9IUqNDFvxJbA&s" alt="">
+      <h3>Coffee Lovers</h3>
+      <p>Discover new cafes and enjoy conversations.</p>
+    </div>
+    <div class="box">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHFYB8ryehTByue1hIQTo82NPGDWbshnLfxg&s" alt="">
+      <h3>Perfect Brew</h3>
+      <p>Explore the love of coffee and community.</p>
+    </div>
+  </div>
+</div>
+</div>
+<div class="footer">
+  <div class="footer-columns">
+    <h4>Products</h4>
+    <a href="#">Shoes</a>
+  </div>
+  <div class="footer-columns">
+    <h4>Category</h4>
+    <a href="#">Men</a>
+    <a href="#">Weekly Pick</a>
+  </div>
+  <div class="footer-columns">
+    <h4>Company Info</h4>
+    <a href="#">About Us</a>
+    <a href="#">Contact Us</a>
+  </div>
+  <div class="footer-columns">
+    <h4>Follow Us</h4>
+    <a href="#">Instagram</a>
+    <a href="#">Facebook</a>
+  </div>
+</div>
+
+</body>
+</html>
