@@ -1,0 +1,305 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>E-grocery Shop</title>
+        <style>
+            .box{
+                border: 5px solid black;
+                width: 1000px;
+                margin: 50px auto; 
+            }
+            
+        .box1 {
+          /* border: 1px solid black; */
+          width: 95%;
+          margin: 30px auto;
+        padding: 10px;
+        background-color: rgb(206, 206, 206);
+            }
+
+        .header {
+        display: inline-block;
+        background: rgb(206, 206, 206);
+        padding: 10px;
+        }
+        .header h1{
+            display: inline-block;
+                font-size:29px;
+                background-color: rgb(206, 206, 206);
+                /* padding: 10px ; */
+                margin:0;
+                text-transform: capitalize;
+            } 
+        .header img{
+            display: inline-block;
+                /* border: 1px solid black; */
+                width: 100px;
+                height: 100px; 
+                margin-left: 500px;
+                padding: 5px;
+                
+            }
+            .box1 p{
+                color: rgb(92, 92, 92);
+                font-size: 18px ;
+                margin: 10px 0;
+                
+            }
+
+            .box1 input{
+                border-radius: 5px;
+                border: none;
+                height: 26px;
+                width: 250px;
+                margin: 10px;
+                padding: 5px;
+                
+            }
+
+            .box2 {
+                /* border: 1px solid black ; */
+                width: 965px;
+                 margin: 1px 25px; 
+               /* margin-left: 20px; */
+                padding: 1px ;
+                background-color: white;
+                display: inline-block;
+            }
+            .box2 p{
+                font-size:15px;
+            color: gray;
+            }
+
+            .rate{
+                
+                /* display: inline-block; */
+                border-radius: 10px;
+                margin-left: 450px ;
+                padding:10px ;
+                width: 150px;
+                font-size: 15px;
+                color: #000;
+                height: 40px;
+            }
+            .sort{
+                /* display: inline-block; */
+                border-radius: 10px;
+                margin-left: 50px ;
+                padding:10px ;
+                width: 200px;
+                font-size: 15px;
+                color: #000;
+                text-transform:capitalize ;
+            }
+
+
+            .box3
+          {  
+            display: inline-block;
+            border: 2px solid rgb(166, 159, 159);
+            width: 250px; 
+            height: auto; 
+            margin: 15px 25px; 
+            /* text-align: center; */
+            background-color:white;
+            border-radius: 10px;
+            padding: 10px;
+        }
+
+        .box3 img
+        {
+            width: 100px;
+            height: 130px;
+            margin: 5px 30%;
+            
+        }
+
+         .offer, .offer1 {
+      display: inline-block;
+      padding: 3px 6px;
+      font-size: 15px;
+      border-radius: 3px;
+      color: #fff;
+      margin: 3px;
+    }
+
+    .offer {
+      background: red;
+    }
+
+    .offer1 {
+      background: green;
+     
+    }
+
+    
+        button
+        {
+            border: none;
+            color: white;
+            text-transform: uppercase;
+            margin-left: 40% ;
+            padding: 5px;
+            background-color:rgb(8, 190, 8);
+            font-size: 20px;
+            border-radius: 3px;
+        }
+        
+        </style>
+    </head>
+    <body>
+        <div class="box">
+
+            <div class="box1">
+        <div class="header">
+                <h1> E-Grocery Super market</h1>
+                <img src="./image/online.png" alt="shop"><br>
+            </div>     
+                <p>
+                    Whatever the occasion , we have goy't you coverd.
+                </p>
+                <input type="text" name="serach" placeholder="search E-Geocery Super market"/>
+        </div>  
+            <div class="box2">
+                <p>
+                    26 Product found
+                <select name="rate" class=" rate">
+                    <option value="30">30</option>
+                    <option value="20">20</option>
+                    <option value="40">40</option>
+                    <option value="50">50</option>
+                    <option value="10">10</option>
+                </select>
+
+            <select name="sortby" class="sort">
+                    <option value="sort by: featured">sort by: featured</option>
+                    <option value="20">20</option>
+                    <option value="40">40</option>     
+                </select>
+                </p>
+            </div>  
+
+        <div class="box3">
+         <span class="offer">Sale</span><br>
+        <span class="offer1">10%</span>
+        <img src="./image/bhujiya sev.jpg" alt="bhujiya sev">
+        <p  style="color: gray;"> Snack & Multices </p>
+        <p style="font-size: 20px; font-weight:bold; text-transform: capitalize;"> Haldiram"s sev Bhujiya</p>
+        <p>⭐⭐⭐⭐⭐ (4.3)(4)</p>
+        <p  style="display: inline;">$21.6</p>
+        <s>$24</s>
+        <button> + Add</button>
+        </div>
+
+        <div class="box3">
+            <br><br><br>
+        <img src="./image/naturi biscuit.jpg" alt="biscuit">
+        <p  style="color: gray;"> Bckary & biscuits </p>
+        <p style="font-size: 20px; font-weight:bold; text-transform: capitalize;"> Nutrichoice Digestive</p>
+        <p>⭐⭐⭐⭐⭐ (4.3)(4)</p>
+        <p  style="display: inline;">$24</p>
+        <s>$24</s>
+        <button> + Add</button>
+        </div>
+
+        <div class="box3">
+            <br>
+        <span class="offer">Buy 1 Get $4 off</span>
+        <img src="./image/5star.jpg" alt="5star">
+        <p  style="color: gray;"> Snack & Multices </p>
+        <p style="font-size: 20px; font-weight:bold; text-transform: capitalize;"> Cadbury5 star  chocolate </p>
+        <p>⭐⭐⭐⭐⭐ (4.3)(4)</p>
+        <p  style="display: inline;">$35</p>
+        <s>$35</s>
+        <button> + Add</button>
+        </div>
+
+        <div class="box3">
+         <span class="offer">Hiot</span><br>
+        <span class="offer1">40%</span>
+        <img src="./image/lay's weffer.jpg" alt="lay's weffer">
+        <p  style="color: gray;"> Snack & Multices </p>
+        <p style="font-size: 20px; font-weight:bold; text-transform: capitalize;"> Onion Flavour potato</p>
+        <p>⭐⭐⭐⭐⭐ (4.3)(4)</p>
+        <p  style="display: inline;">$3</p>
+        <s>$5</s>
+        <button> + Add</button>
+        </div>
+
+        <div class="box3">
+            <br><br>
+             <span class="offer1">35%</span>
+        <img src="./image/popcorn.jpg" alt="popcorn">
+        <p  style="color: gray;"> Instant Food  </p>
+        <p style="font-size: 20px; font-weight:bold; text-transform: capitalize;"> Salted Instant Popcorn</p>
+        <p>⭐⭐⭐⭐⭐ (4.3)(4)</p>
+        <p  style="display: inline;">$11.7</p>
+        <s>$18</s>
+        <button> + Add</button>
+        </div>
+
+      <div class="box3">
+        <br><br>
+         <span class="offer">Buy 1 Get $4 off</span>
+        <img src="./image/5star.jpg" alt="5star">
+        <p  style="color: gray;"> Snack & Multices </p>
+        <p style="font-size: 20px; font-weight:bold; text-transform: capitalize;"> Cadbury5 star  chocolate </p>
+        <p>⭐⭐⭐⭐⭐ (4.3)(4)</p>
+        <p  style="display: inline;">$35</p>
+        <s>$35</s>
+        <button> + Add</button>
+        </div>
+
+        <div class="box3">
+        <span class="offer">Hiot</span><br>
+        <span class="offer1">40%</span>
+        <img src="./image/bhujiya sev.jpg" alt="bhujiya sev">
+        <p  style="color: gray;"> Snack & Multices </p>
+        <p style="font-size: 20px; font-weight:bold; text-transform: capitalize;"> Haldiram"s sev Bhujiya</p>
+        <p>⭐⭐⭐⭐⭐ (4.3)(4)</p>
+        <p  style="display: inline;">$21.6</p>
+        <s>$24</s>
+        <button> + Add</button>
+        </div>
+
+        <div class="box3">
+            <br>
+             <span class="offer1">40%</span>
+        <img src="./image/bluebarry.jpg" alt="bluebarry">
+        <p style="color: gray;">Dairy Bread & Eggs </p>
+        <p style="font-size: 20px; font-weight:bold; text-transform: capitalize;"> Bluebarry Greek yougurt</p>
+        <p>⭐⭐⭐⭐⭐ (4.3)(4)</p>
+        <p  style="display: inline;">$14.4</p>
+        <s>$24</s>
+        <button> + Add</button>
+        </div>
+
+         <div class="box3">
+            <br><br><br>
+        <img src="./image/cheese.jpg" alt="cheese">
+        <p  style="color: gray;">Cheese slice  </p>
+        <p style="font-size: 20px; font-weight:bold; text-transform: capitalize;"> Yammy Cheese</p>
+        <p>⭐⭐⭐⭐⭐ (4.3)(4)</p>
+        <p  style="display: inline;">$50.7</p>
+        <s>$75</s>
+        <button> + Add</button>
+        </div>
+
+         <div class="box3">
+             <span class="offer1">15%</span>
+        <img src="./image/corn flashk.jpg" alt="corn flashk">
+        <p  style="color: gray;">Immunity energy</p>
+        <p style="font-size: 20px; font-weight:bold; text-transform: capitalize;"> Corn flashk</p>
+        <p>⭐⭐⭐⭐⭐ (4.3)(4)</p>
+        <p  style="display: inline;">$104</p>
+        <s>$150</s>
+        <button> + Add</button>
+        </div>
+        
+        </div>
+        
+        
+    </body>
+    </html>
